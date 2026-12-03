@@ -13,7 +13,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: router
+model: claude-haiku-4.5
 checkout: {}
 network:
   allowed:
